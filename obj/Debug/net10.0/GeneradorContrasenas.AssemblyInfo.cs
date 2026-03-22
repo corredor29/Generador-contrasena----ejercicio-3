@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GeneradorContrasenas")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6bf00ef2947e5914430b7c433fc2759cf7b4dd0e")]
 [assembly: System.Reflection.AssemblyProductAttribute("GeneradorContrasenas")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GeneradorContrasenas")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
